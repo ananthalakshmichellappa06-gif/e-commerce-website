@@ -9,3 +9,4 @@ main cityyyyy
 our products
 groceries
 dresses
+accessories

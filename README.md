@@ -11,4 +11,4 @@ groceries
 dresses
 accessories
 watch
-devices
+devicess

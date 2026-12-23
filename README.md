@@ -13,3 +13,4 @@ accessories
 watch
 devicess
 books
+fruits
